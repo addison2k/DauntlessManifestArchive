@@ -11,4 +11,5 @@ bffb09c391435331df23302f3809dc2f191daa00  manifests/Windows/Dauntless_1.13.5.545
 c5ff78582b97e0f67a9cf79d7f6842cfd9049007  manifests/Windows/Dauntless_1.14.5.582369.manifest
 db712f4f6d8adf8be4fa957047b8914dc58bb3e2  manifests/Windows/Dauntless_1.14.6.615145.manifest
 aa70748e4c0a776a991f2bac10ad342adaa31476  manifests/Windows/Dauntless_1.14.7.647472.manifest
+ebe399009a64dbe19f979415900b41ab4b558ac7  manifests/Windows/Dauntless_2.1.0.681846.manifest
 2406ba6b70410692acbad2dbbcd9090e0349576e  manifests/Windows/Dauntless_2.1.1.682875.manifest

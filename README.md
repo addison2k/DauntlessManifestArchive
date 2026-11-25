@@ -14,7 +14,6 @@ Dauntless shut down in May 2025, but Epic's CDN still serves the chunks for old 
 | Version | Why |
 |---|---|
 | **1.4.4** | Target build of the dauntless-revived private server project |
-| **2.1.0.681846** | First Awakening build |
 | Anything from 2019 or early 2020 | 1.4.3 (2020) is the oldest build archived so far |
 
 If you ever installed Dauntless through Epic, Legendary or Heroic, you may have one of these without knowing it. [Checking takes two minutes](CONTRIBUTING.md).
@@ -36,9 +35,10 @@ If you ever installed Dauntless through Epic, Legendary or Heroic, you may have 
 | 1.14.5 | 582369 | 611 | 14.90 GB | 15.40 GB | [download](manifests/Windows/Dauntless_1.14.5.582369.manifest) | `c5ff78582b97e0f67a9cf79d7f6842cfd9049007` |
 | 1.14.6 | 615145 | 611 | 14.89 GB | 15.40 GB | [download](manifests/Windows/Dauntless_1.14.6.615145.manifest) | `db712f4f6d8adf8be4fa957047b8914dc58bb3e2` |
 | 1.14.7 | 647472 | 611 | 14.89 GB | 15.39 GB | [download](manifests/Windows/Dauntless_1.14.7.647472.manifest) | `aa70748e4c0a776a991f2bac10ad342adaa31476` |
+| 2.1.0 | 681846 | 832 | 13.84 GB | 14.43 GB | [download](manifests/Windows/Dauntless_2.1.0.681846.manifest) | `ebe399009a64dbe19f979415900b41ab4b558ac7` |
 | 2.1.1 | 682875 | 832 | 13.86 GB | 14.45 GB | [download](manifests/Windows/Dauntless_2.1.1.682875.manifest) | `2406ba6b70410692acbad2dbbcd9090e0349576e` |
 
-1.14.7 was downloaded in full from Epic's CDN on October 11, 2026. 1.14.5 was spot-checked on October 19, 2026, and 1.14.1 on October 24, 2026. 1.4.3 was added on October 29, 2026. 1.3.1 was added on November 6, 2026 and spot-checked the same day. 1.9.0 was added on November 7, 2026 and spot-checked the same day (12 of 12 sampled chunks still served). 1.13.3 was added on November 13, 2026, and 1.13.5 on November 16, 2026. The other builds were spot-checked or added the same week. Epic can remove old chunks at any time, so a manifest here is not a guarantee.
+1.14.7 was downloaded in full from Epic's CDN on October 11, 2026. 1.14.5 was spot-checked on October 19, 2026, and 1.14.1 on October 24, 2026. 1.4.3 was added on October 29, 2026. 1.3.1 was added on November 6, 2026 and spot-checked the same day. 1.9.0 was added on November 7, 2026 and spot-checked the same day (12 of 12 sampled chunks still served). 1.13.3 was added on November 13, 2026, and 1.13.5 on November 16, 2026. 2.1.0 was added on November 25, 2026. The other builds were spot-checked or added the same week. Epic can remove old chunks at any time, so a manifest here is not a guarantee.
 
 ## Wanted builds
 
@@ -65,7 +65,7 @@ Dauntless was on the Epic Games Store from May 21, 2019 until the shutdown, so e
 | 1.12.x | October to December 2022 | **1.12.0 archived**, others wanted |
 | 1.13.x | January to April 2023 | **1.13.3 and 1.13.5 archived**, others wanted |
 | 1.14.x | April 2023 to April 2024 | **1.14.1, 1.14.5, 1.14.6 and 1.14.7 archived**, others wanted |
-| 2.1.x | December 2024, Awakening | **2.1.1 archived**, 2.1.0 wanted |
+| 2.1.x | December 2024, Awakening | **2.1.0 and 2.1.1 archived** |
 
 ### Known point releases, 1.12 onward
 
@@ -90,7 +90,7 @@ Dauntless was on the Epic Games Store from May 21, 2019 until the shutdown, so e
 | 1.14.5 (build 582369) | 2023 | **archived** |
 | 1.14.6 (build 615145) | December 14, 2023 | **archived** |
 | 1.14.7 (build 647472) | April 9, 2024 | **archived** |
-| 2.1.0 (build 681846) | December 2024 | wanted |
+| 2.1.0 (build 681846) | December 2024 | **archived** |
 | 2.1.1 (build 682875) | December 2024 | **archived** |
 
 Any build not listed here is wanted too, including Mac builds if they exist.
@@ -124,6 +124,7 @@ Open an issue, or message the maintainer on Discord: `addison2k`
 - 1.14.5: Santi
 - 1.14.6: Khodex
 - 1.14.7: Moyka009
+- 2.1.0: Supr64
 - Tooling: [meszmate/manifest](https://github.com/meszmate/manifest), with a [fix for uncompressed chunks](TOOL.md)
 - Inspired by [VastBlast/FortniteManifestArchive](https://github.com/VastBlast/FortniteManifestArchive)
 
