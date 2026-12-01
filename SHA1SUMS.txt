@@ -1,3 +1,4 @@
+7165484643d6e6478c33292ea5d4b54508d1b4de  manifests/Windows/Dauntless_1.1.4.182100.manifest
 3912f667a4ec6ca6f92576b5f31c87db876b6460  manifests/Windows/Dauntless_1.3.1.210792.manifest
 98d84c30419d283e10fc4f02901ecb30fe91d910  manifests/Windows/Dauntless_1.4.3.237438.manifest
 18680f431b1bed1258c283aae8a2244ddef1fdb8  manifests/Windows/Dauntless_1.5.4.259586.manifest
